@@ -30,4 +30,4 @@ or:
 
 
 ### WARNING!
-If you use **!-EOF-!** string in your message. It will be automatically removed.
+If you use **!-EOF-!** string in your message, it will be automatically removed.
